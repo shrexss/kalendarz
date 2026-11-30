@@ -1,0 +1,16 @@
+# Foldery tymczasowe i konfiguracja IDE
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Pakiety i wyniki testów
+packages/
+**/packages/
+TestResults/
+
+# Rust / Cargo
+**/target/
+**/*.rs.bk
+*.pdb
